@@ -11,7 +11,7 @@ client = OpenAI(
 print("--- 普通对话测试 ---")
 try:
     completion = client.chat.completions.create(
-        model="Qwen2.5-3B",  # 必须与您启动命令中的 --served-model-name 一致
+        model="qwen2.5-3b",  # 必须与您启动命令中的 --served-model-name 一致
         messages=[
             {"role": "system", "content": "你是一个乐于助人的AI助手。"},
             {"role": "user", "content": "请用Python写一个简单的Hello World程序。"}
@@ -31,7 +31,7 @@ except Exception as e:
 print("\n--- 流式对话测试 ---")
 try:
     stream = client.chat.completions.create(
-        model="Qwen2.5-3B",
+        model="qwen2.5-3b",
         messages=[
             {"role": "user", "content": "给我讲一个简短的鬼故事。"}
         ],

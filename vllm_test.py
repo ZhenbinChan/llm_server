@@ -9,7 +9,7 @@ client = OpenAI(
 )
 
 chat_response = client.chat.completions.create(
-    model="Qwen2.5-3B",
+    model="qwen2.5-3b",
     messages=[
         {"role": "user", "content": "Give me a short introduction to large language models."},
     ],
